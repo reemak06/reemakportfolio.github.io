@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reemak Dawe | Data Scientist Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:700,400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      color: #1c2237;
+      background: url('https://user-gen-media-assets.s3.amazonaws.com/seedream_images/cf2dd22c-6e86-447d-b61a-0304f6ed437f.png') no-repeat center top fixed;
+      background-size: cover;
+      min-height: 100vh;
+    }
+    .header-bg {
+      background: linear-gradient(120deg, #0093e9cc 0%, #80d0c7cc 100%);
+      position: relative;
+      box-shadow: 0 4px 24px #00518330;
+      padding-top: 0;
+      padding-bottom: 24px;
+      border-bottom: 6px solid #00bcd4;
+      text-align: center;
+      overflow: hidden;
+    }
+    .header-bg .overlay-graphic {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background-image: url('https://www.transparenttextures.com/patterns/cubes.png'), linear-gradient(120deg, #0093e970 0%, #80d0c750 100%);
+      opacity: 0.12;
+      pointer-events: none;
+    }
+    .avatar {
+      border-radius: 50%;
+      border: 5px solid #fff;
+      width: 132px; height: 132px;
+      margin-top: 42px;
+      box-shadow: 0 4px 22px #2223;
+      background: #f8fbff;
+      position: relative;
+      z-index: 2;
+      object-fit: cover;
+    }
+    .main-title {
+      font-size: 2.7em;
+      font-weight: 900;
+      margin-bottom: 8px;
+      margin-top: 14px;
+      color: #111;
+      letter-spacing: 1.5px;
+      z-index: 2;
+      position: relative;
+    }
+    .subtitle {
+      font-size: 1.3em;
+      margin-bottom: 16px;
+      color: #fff;
+      font-weight: 700;
+      text-shadow: 0 3px 10px #00406c33;
+      z-index: 2;
+      position: relative;
+    }
+    .contact { z-index: 2; position: relative; }
+    .contact a {
+      color: #fff; font-weight: 700; text-decoration: underline;
+      text-shadow: 0 2px 8px #00305533;
+    }
+    nav {
+      background: rgba(255,255,255,0.98);
+      border-bottom: 1px solid #dfe6e9;
+      text-align: center;
+      padding: 14px 0;
+      font-weight: 600;
+      font-size: 1.04em;
+    }
+    nav a {
+      color: #005183;
+      text-decoration: none;
+      margin: 0 22px;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: #00bcd4; }
+    .container {
+      background: rgba(255,255,255,0.995);
+      max-width: 1050px;
+      margin: 38px auto 24px auto;
+      border-radius: 16px;
+      padding: 32px 38px;
+      box-shadow: 0 2px 16px #cfd8dc60;
+    }
+    section { margin-bottom: 48px; }
+    .section-title {
+      color: #0366d6;
+      margin-bottom: 18px;
+      font-size: 1.35em;
+      border-bottom: 2px solid #e3e3e3;
+      padding-bottom: 6px;
+      letter-spacing: 0.6px;
+    }
+    .skills-badge {
+      background: #e3f2fd;
+      color: #005183;
+      font-weight: 600;
+      border-radius: 38px;
+      padding: 8px 20px;
+      margin: 6px 8px 6px 0;
+      display: inline-block;
+      font-size: 1em;
+      box-shadow: 0 2px 12px #e1e1e1;
+    }
+    .projects-list { display: flex; flex-wrap: wrap; gap: 28px; justify-content:left;}
+    .project-card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 2px 10px #9e9e9e30;
+      width: 350px; min-height: 360px;
+      transition: box-shadow .22s, transform .19s;
+      padding: 20px 21px 20px 21px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      border-left: 5px solid #00bcd4;
+    }
+    .project-card:hover { box-shadow: 0 8px 26px #59b9e560; transform: translateY(-3px) scale(1.025);}
+    .project-card img {
+      width: 100%; height: 136px;
+      object-fit: cover; border-radius: 9px; margin-bottom:10px;
+      background: #e3f2fd;
+      box-shadow: 0 2px 20px #e1e3e170;
+    }
+    .project-title { font-weight: 700; color: #0366d6; font-size: 1.1em; margin-bottom: 7px;}
+    .project-title a { color: #0366d6; }
+    .project-desc { color: #2c3447; font-size: .99em; margin-bottom: 13px;}
+    .footer {
+      background: #f6fbfe; color: #888; text-align: center;
+      padding: 30px 0 10px 0; font-size: 1.03em; margin-top: 60px; border-top: 2px solid #00bcd4;
+    }
+    @media (max-width: 790px) {
+      .projects-list {flex-direction: column; gap: 0;}
+      .container { padding: 16px 5px;}
+      .project-card { width: 96vw;}
+      .avatar {width:80px;height:80px;margin-bottom:10px;}
+    }
+  </style>
+</head>
+<body>
+  <div class="header-bg">
+    <div class="overlay-graphic"></div>
+    <img src="https://avatars.githubusercontent.com/u/112681161?v=4" alt="Reemak Dawe - Avatar" class="avatar"/>
+    <div class="main-title">Reemak Dawe</div>
+    <div class="subtitle">Junior Data Scientist</div>
+    <div class="contact">
+      <a href="mailto:dawereemak@gmail.com">dawereemak@gmail.com</a> | +91-9862514252 <br>
+      <a href="https://linkedin.com/in/reemakdawe12" target="_blank">LinkedIn</a> |
+      <a href="https://github.com/reemak06" target="_blank">GitHub</a>
+    </div>
+  </div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#publications">Publications</a>
+  </nav>
+  <div class="container">
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <p>
+        Driven Computer Science graduate with deep roots in data science, machine learning, and big data analytics. Skilled in Python, SQL, visualizations (Power BI, Tableau), and Hadoop. Passionate about extracting real-world insights and solving challenges using analytics.
+      </p>
+    </section>
+    <section id="skills">
+      <h2 class="section-title">Skills</h2>
+      <span class="skills-badge">Python</span>
+      <span class="skills-badge">SQL</span>
+      <span class="skills-badge">C</span>
+      <span class="skills-badge">Java</span>
+      <span class="skills-badge">Pandas</span>
+      <span class="skills-badge">NumPy</span>
+      <span class="skills-badge">scikit-learn</span>
+      <span class="skills-badge">Deep Learning</span>
+      <span class="skills-badge">CNN</span>
+      <span class="skills-badge">VGG-19</span>
+      <span class="skills-badge">DenseNet</span>
+      <span class="skills-badge">Inception ResNetV2</span>
+      <span class="skills-badge">Power BI</span>
+      <span class="skills-badge">Tableau</span>
+      <span class="skills-badge">SQL, MongoDB, DBMS</span>
+      <span class="skills-badge">Hadoop HDFS</span>
+      <span class="skills-badge">MapReduce</span>
+      <span class="skills-badge">ETL</span>
+      <span class="skills-badge">Cloud Computing</span>
+      <span class="skills-badge">Computer Networks</span>
+    </section>
+    <section id="projects">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="projects-list">
+        <div class="project-card">
+          <img src="https://user-gen-media-assets.s3.amazonaws.com/seedream_images/2142d2e1-70ac-41b5-8c86-c96533c1fc06.png" alt="Retinal OCT Real Image"/>
+          <div class="project-title"><a href="https://github.com/reemak06/IS" target="_blank">Retinal OCT Multi-Class Classification</a></div>
+          <div class="project-desc">
+            <b>Field:</b> Medical Imaging, Deep Learning <br>
+            <b>Details:</b> Built CNN, VGG-19, DenseNet-121 models achieving 93.2% accuracy. Improved diagnostic capability for retinal disease detection through cross-sectional eye scans.
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="https://user-gen-media-assets.s3.amazonaws.com/seedream_images/209627f1-f1ef-449a-901e-b03d63595f12.png" alt="Skin Cancer Project"/>
+          <div class="project-title"><a href="https://github.com/reemak06/Tactile_Watch" target="_blank">Automated Skin Cancer Segmentation</a></div>
+          <div class="project-desc">
+            <b>Field:</b> Medical Imaging, Dermatology, ML <br>
+            <b>Details:</b> Developed segmentation models using deep learning for early cancer detection, automating lesion localization and diagnosis from skin lesion photos.
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="https://user-gen-media-assets.s3.amazonaws.com/seedream_images/8b42b7cd-c655-48da-8974-43c86005190e.png" alt="Fraud Detection ML"/>
+          <div class="project-title"><a href="https://github.com/reemak06/fraud_detection_ML" target="_blank">Fraud Detection ML</a></div>
+          <div class="project-desc">
+            <b>Field:</b> Machine Learning, Security <br>
+            <b>Details:</b> Machine learning models to detect fraudulent activity. Techniques include supervised ML, feature engineering, and detection dashboard analytics.
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="https://user-gen-media-assets.s3.amazonaws.com/seedream_images/17f4c84c-649b-4a23-a2e9-8bfbb2169002.png" alt="Weather Analysis"/>
+          <div class="project-title"><a href="https://github.com/reemak06/models" target="_blank">Weather Analysis with Hadoop</a></div>
+          <div class="project-desc">
+            <b>Field:</b> Big Data, Analytics <br>
+            <b>Details:</b> Big data project analyzing weather patterns using Hadoop HDFS, MapReduce, and ETL for actionable insights and dashboards from large datasets.
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="experience">
+      <h2 class="section-title">Work Experience</h2>
+      <ul>
+        <li>
+          <b>Software Engineer Intern, HonnavarTech Solution LLP</b><br>
+          Developed AI-enabled smartwatch app (Edge Impulse); deployed e-commerce site and scalable Flutter applications.
+        </li>
+      </ul>
+    </section>
+    <section id="education">
+      <h2 class="section-title">Education</h2>
+      <ul>
+        <li><b>B.E. (CSE), KLE Technological University, Hubli</b> — CGPA: 6.55</li>
+        <li><b>Higher Secondary (CBSE), The Sagar School, Alwar</b> — 75% (99% in CS)</li>
+        <li><b>Secondary (CBSE), Vivekananda Kendra Vidyalaya, Nirjuli</b> — CGPA: 10.0</li>
+      </ul>
+    </section>
+    <section id="certifications">
+      <h2 class="section-title">Certifications</h2>
+      <ul>
+        <li>Kubernetes Course Completion (Infosys)</li>
+        <li>The Bits and Bytes of Computer Networking (Coursera)</li>
+        <li>Flutter & Dart (Udemy, 2023)</li>
+        <li>Cyber Security and Information (NPTEL)</li>
+      </ul>
+    </section>
+    <section id="publications">
+      <h2 class="section-title">Publications</h2>
+      <ul>
+        <li>Deep Learning Approaches for Multi-Class Classification of Breast Cancer Images, IEEE ICCCI</li>
+        <li>Retinal OCT Image Classification Using Deep Learning Techniques, IEEE</li>
+      </ul>
+    </section>
+  </div>
+  <div class="footer">
+    &copy; 2025 Reemak Dawe &middot; Portfolio generated by Comet Assistant
+  </div>
+</body>
+</html>
